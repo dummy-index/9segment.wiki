@@ -13,9 +13,11 @@
 * Xが無理な字形になっている。
 * xが無理な字形になっている。xとχ（これは仕方がないが）とψが同じ字形になってしまっている。→yに使っていた字形をxに振り直した。
 * ∃と区別するには3の字形をいじる必要あり。
-* 各セグメントをバーにするか六角形にするか微調整するか、とか考えるとセグメント形状と真理値表に分けてフォントは自動生成したいなあ、
+* 各セグメントをバーにするか六角形にするか微調整するか、とか考えるとセグメント形状と真理値表に分けてフォントは自動生成したいなあ、→実施。
 
 ## 関連項目
 [Nine-segment display - Wikipedia, the free encyclopedia](http://en.wikipedia.org/wiki/Nine-segment_display)
 
 [Universal Numeric Segmented Display - arXiv.org](http://arxiv.org/ftp/arxiv/papers/1009/1009.4977.pdf)
+
+[にしき的フォント - TYPVS LITTERARVM NISICIAE](http://hwm3.gyao.ne.jp/shiroi-niwatori/nishiki-teki.htm)
