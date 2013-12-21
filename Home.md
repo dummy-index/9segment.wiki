@@ -15,6 +15,8 @@
 * ∃と区別するには3の字形をいじる必要あり。
 * 各セグメントをバーにするか六角形にするか微調整するか、とか考えるとセグメント形状と真理値表に分けてフォントは自動生成したいなあ、→実施。
 * 美しくないZ→7セグの斜線が途切れたZに変更。
+* gがSに見えてしまう。→セグメント形状を見直して右上のつながりを良くしたがまだ足りない。
+* eとgとSのサイズ感が全部一緒。→
 
 ## 関連項目
 [Nine-segment display - Wikipedia, the free encyclopedia](http://en.wikipedia.org/wiki/Nine-segment_display)
