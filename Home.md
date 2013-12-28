@@ -1,11 +1,11 @@
-![viewed in fontforge](https://github.com/dummy-index/9segment/raw/master/screenshots/9seg01.png)
+![viewed in fontforge](https://github.com/dummy-index/9segment/raw/master/screenshots/9seg02.png)
 
 7セグに右下がりの斜線を2本足して9セグにしてみるテスト。
 ターゲットはASCII+Greek(というかSymbol)
 
 頭がもげそうなAとか90度横倒しになったαとかνとか、ひと通り「9セグではどうしようもない」というところまで煮詰めた上で更なるエレメント拡張を考えるというストーリー。とは言ってもCyrillicをコンプするのはあきらめる。
 
-可能字形総数2^9=512通りに対して現在の異なりグリフ数約170個（SPACE含む、エレメントに基づいていないピリオド等除く）。
+可能字形総数2^9=512通りに対して現在の異なりグリフ数約180個（SPACE含む、エレメントに基づいていないピリオド等除く）。
 
 ## 問題点
 * /と\が根本的に無理。→階段形の出番がしばらくなさそうなのでこちらに割り当てた。→と思ったらKOPPAと衝突。
@@ -16,7 +16,7 @@
 * 各セグメントをバーにするか六角形にするか微調整するか、とか考えるとセグメント形状と真理値表に分けてフォントは自動生成したいなあ、→実施。
 * 美しくないZ→7セグの斜線が途切れたZに変更。
 * gがSに見えてしまう。→セグメント形状を見直して右上のつながりを良くしたがまだ足りない。
-* eとgとSのサイズ感が全部一緒。→
+* eとgとSのサイズ感が全部一緒。→まずeを小振り字形に変更。
 
 ## 関連項目
 [Nine-segment display - Wikipedia, the free encyclopedia](http://en.wikipedia.org/wiki/Nine-segment_display)
