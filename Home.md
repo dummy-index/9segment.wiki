@@ -27,7 +27,7 @@ License: SIL Open Font License 1.1 (TBD)
 * Δと∇を途切れてもいいから大きくした。
 * 中点をとりあえず小三角にしてみたが、なんとかならんかな。
 * DPつきの0～9をU+E28F（ARIBによるPUA、本来ならU+1F100だけれど）とU+2488～U+2490に置いてみた。
-* fontforgeが2013-10-08版(いわゆるunofficial-cygwin版)のまま。2015-01-21版にアップグレードしてみたらPasteIntoがおかしくなったのでとりあえず保留。
+* fontforge(unofficial-cygwin版)が2013-10-08版のまま。2015-01-21版にアップグレードしてみたらPasteIntoがおかしくなったのでとりあえず保留。
 
 ## 関連項目
 [Nine-segment display - Wikipedia, the free encyclopedia](http://en.wikipedia.org/wiki/Nine-segment_display)
