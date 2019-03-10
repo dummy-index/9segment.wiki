@@ -37,3 +37,5 @@ License: SIL Open Font License 1.1 (TBD)
 [Universal Numeric Segmented Display - arXiv.org](http://arxiv.org/ftp/arxiv/papers/1009/1009.4977.pdf)
 
 [にしき的フォント - TYPVS LITTERARVM NISICIAE](http://hwm3.gyao.ne.jp/shiroi-niwatori/nishiki-teki.htm)
+
+[7セグメント フォント - Google 検索](https://www.google.com/search?q=7%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88+%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88&tbm=isch)
